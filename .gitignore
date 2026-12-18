@@ -1,0 +1,12 @@
+.env
+portfolio.json
+stock_universe.json
+data/
+reports/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dashboard/node_modules/
+dashboard/dist/
+dashboard/coverage/

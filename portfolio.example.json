@@ -1,0 +1,44 @@
+{
+  "user_finances": {
+    "total_liquid_bank_balance": 500000.0,
+    "free_cash_for_trading": 100000.0,
+    "risk_tolerance_per_trade_pct": 1.5
+  },
+  "analysis_settings": {
+    "minimum_reward_risk": 3.0,
+    "max_sector_allocation_pct": 25.0,
+    "max_single_holding_pct": 20.0,
+    "default_trim_pct": 50.0,
+    "history_period": "2y",
+    "recent_analysis_sessions": 126
+  },
+  "cost_tax_profile": {
+    "profile_name": "indian_delivery_equity_example",
+    "notes": "User-reviewable example assumptions only; not tax or legal advice.",
+    "brokerage_pct": 0.0,
+    "brokerage_flat_per_order": 20.0,
+    "stt_delivery_pct": 0.1,
+    "stt_intraday_sell_pct": 0.025,
+    "stamp_duty_buy_pct": 0.015,
+    "exchange_txn_pct": 0.00297,
+    "sebi_turnover_pct": 0.0001,
+    "ipft_pct": 0.0001,
+    "gst_pct": 18.0,
+    "gst_base": "brokerage_plus_exchange_sebi",
+    "equity_stcg_tax_pct": 20.0,
+    "equity_ltcg_tax_pct": 12.5,
+    "apply_equity_tax_example": true
+  },
+  "current_holdings": [
+    {
+      "symbol": "TCS",
+      "exchange": "NSE",
+      "buy_price": 3850.0,
+      "quantity": 25,
+      "holding_type": "SWING",
+      "buy_date": "2025-01-10",
+      "sector": "Information Technology"
+    }
+  ],
+  "target_watchlist": []
+}

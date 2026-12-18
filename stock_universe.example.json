@@ -1,0 +1,170 @@
+{
+  "version": "1.0.0",
+  "default_exchange": "NSE",
+  "notes": "Curated seed lists for selected Indian equities and ETFs. Group lists are curated seeds, not guaranteed exhaustive or permanently current group classifications.",
+  "corporate_action_aliases": {
+    "TATAMOTORS": {
+      "status": "DEMERGER_REVIEW",
+      "related_symbols": ["TMPV", "TMCV"],
+      "effective_date": "2025-10-01",
+      "warning": "Tata Motors demerger into passenger (TMPV) and commercial (TMCV) vehicles: do not concatenate incompatible pre- and post-demerger price series."
+    },
+    "TMPV": {
+      "status": "POST_DEMERGER_SUCCESSOR",
+      "related_symbols": ["TATAMOTORS", "TMCV"],
+      "effective_date": "2025-10-01",
+      "warning": "TMPV is a post-demerger Tata Motors successor symbol; verify listing history and avoid mixing pre-demerger TATAMOTORS series."
+    },
+    "TMCV": {
+      "status": "POST_DEMERGER_SUCCESSOR",
+      "related_symbols": ["TATAMOTORS", "TMPV"],
+      "effective_date": "2025-10-01",
+      "warning": "TMCV is a post-demerger Tata Motors successor symbol; verify listing history and avoid mixing pre-demerger TATAMOTORS series."
+    }
+  },
+  "asset_classifications": {
+    "SILVERBEES": {
+      "asset_class": "COMMODITY_ETF",
+      "sector": "Commodities - Silver ETF",
+      "equity_assumptions_applicable": false
+    },
+    "GOLDBEES": {
+      "asset_class": "COMMODITY_ETF",
+      "sector": "Commodities - Gold ETF",
+      "equity_assumptions_applicable": false
+    },
+    "BANKBEES": {
+      "asset_class": "EQUITY_ETF",
+      "sector": "Financial Services - Banking ETF",
+      "equity_assumptions_applicable": true
+    }
+  },
+  "symbol_notes": {
+    "INDIGO": "InterGlobe Aviation Ltd",
+    "CEATLTD": "CEAT Ltd",
+    "GULFOILLUB": "Gulf Oil Lubricants India Ltd",
+    "JINDALSTEL": "Jindal Steel & Power Ltd (not Jindal Stainless / JSL)",
+    "JIOFIN": "Jio Financial Services Ltd (not Reliance Jio Infocomm or Jio Platforms)",
+    "RUBICON": "Rubicon Research — requires listing/symbol availability validation",
+    "LGEINDIA": "LG Electronics India — requires listing/symbol availability validation",
+    "HYUNDAI": "Hyundai Motor India Ltd — newer listing, may have insufficient EMA200 history"
+  },
+  "groups": [
+    {
+      "id": "tata",
+      "name": "Tata",
+      "enabled": true,
+      "category": "Conglomerate",
+      "symbols": [
+        "TCS", "TATASTEEL", "TATAPOWER", "TATACONSUM", "TATACHEM", "TATACOMM",
+        "TATAELXSI", "TATAINVEST", "TITAN", "TRENT", "INDIHOTEL", "VOLTAS",
+        "RALLIS", "NELCO", "TTML", "TATATECH", "TATACAP", "TMPV", "TMCV"
+      ]
+    },
+    {
+      "id": "reliance",
+      "name": "Reliance",
+      "enabled": true,
+      "category": "Conglomerate",
+      "notes": "Reliance Industries / Mukesh Ambani group scope. Excludes Reliance Power and Reliance Infrastructure. JIOFIN is Jio Financial Services.",
+      "symbols": [
+        "RELIANCE", "JIOFIN", "RIIL", "DEN", "HATHWAY", "NETWORK18", "TV18BRDCST", "JUSTDIAL"
+      ]
+    },
+    {
+      "id": "adani",
+      "name": "Adani",
+      "enabled": true,
+      "category": "Conglomerate",
+      "symbols": [
+        "ADANIENT", "ADANIPORTS", "ADANIPOWER", "ADANIGREEN", "ADANIENSOL",
+        "ATGL", "ACC", "AMBUJACEM", "NDTV"
+      ]
+    },
+    {
+      "id": "bajaj",
+      "name": "Bajaj",
+      "enabled": true,
+      "category": "Conglomerate",
+      "symbols": [
+        "BAJAJ-AUTO", "BAJFINANCE", "BAJAJFINSV", "BAJAJHLDNG", "BAJAJHFL",
+        "BAJAJELEC", "BAJAJHIND", "BAJAJCON", "BAJAJHCARE"
+      ]
+    },
+    {
+      "id": "godrej",
+      "name": "Godrej",
+      "enabled": true,
+      "category": "Conglomerate",
+      "symbols": [
+        "GODREJIND", "GODREJCP", "GODREJPROP", "GODREJAGROVET", "ASTEC"
+      ]
+    },
+    {
+      "id": "major_banks",
+      "name": "Major banks",
+      "enabled": true,
+      "category": "Banking",
+      "symbols": [
+        "HDFCBANK", "ICICIBANK", "SBIN", "KOTAKBANK", "AXISBANK", "INDUSINDBK",
+        "BANKBARODA", "PNB", "CANBK", "UNIONBANK", "IDFCFIRSTB", "FEDERALBNK",
+        "AUBANK", "IDBI"
+      ]
+    },
+    {
+      "id": "automobiles",
+      "name": "Automobiles",
+      "enabled": true,
+      "category": "Automobiles",
+      "symbols": ["TVSMOTOR", "HEROMOTOCO", "HYUNDAI", "BAJAJ-AUTO", "TMPV", "TMCV"]
+    },
+    {
+      "id": "pharmaceuticals",
+      "name": "Pharmaceuticals",
+      "enabled": true,
+      "category": "Pharmaceuticals",
+      "symbols": ["SUNPHARMA", "RUBICON"]
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "enabled": true,
+      "category": "Metals & Steel",
+      "symbols": ["TATASTEEL", "JSWSTEEL", "JINDALSTEL"]
+    },
+    {
+      "id": "tyres",
+      "name": "Tyres",
+      "enabled": true,
+      "category": "Auto Ancillaries",
+      "symbols": ["CEATLTD", "MRF"]
+    },
+    {
+      "id": "etfs",
+      "name": "ETFs",
+      "enabled": true,
+      "category": "ETFs",
+      "symbols": ["SILVERBEES", "GOLDBEES", "BANKBEES"]
+    }
+  ],
+  "individual_symbols": [
+    { "symbol": "TVSMOTOR", "exchange": "NSE", "sector": "Automobiles" },
+    { "symbol": "HEROMOTOCO", "exchange": "NSE", "sector": "Automobiles" },
+    { "symbol": "RUBICON", "exchange": "NSE", "sector": "Pharmaceuticals" },
+    { "symbol": "SUNPHARMA", "exchange": "NSE", "sector": "Pharmaceuticals" },
+    { "symbol": "SILVERBEES", "exchange": "NSE", "sector": "Commodities - Silver ETF" },
+    { "symbol": "GOLDBEES", "exchange": "NSE", "sector": "Commodities - Gold ETF" },
+    { "symbol": "BANKBEES", "exchange": "NSE", "sector": "Financial Services - Banking ETF" },
+    { "symbol": "INDIGO", "exchange": "NSE", "sector": "Aviation" },
+    { "symbol": "HYUNDAI", "exchange": "NSE", "sector": "Automobiles" },
+    { "symbol": "LGEINDIA", "exchange": "NSE", "sector": "Consumer Durables" },
+    { "symbol": "CEATLTD", "exchange": "NSE", "sector": "Tyres" },
+    { "symbol": "MRF", "exchange": "NSE", "sector": "Tyres" },
+    { "symbol": "GULFOILLUB", "exchange": "NSE", "sector": "Oil & Lubricants" },
+    { "symbol": "JIOFIN", "exchange": "NSE", "sector": "Financial Services" },
+    { "symbol": "LT", "exchange": "NSE", "sector": "Engineering & Construction" },
+    { "symbol": "JSWSTEEL", "exchange": "NSE", "sector": "Metals & Steel" },
+    { "symbol": "JINDALSTEL", "exchange": "NSE", "sector": "Metals & Steel" },
+    { "symbol": "BLUESTARCO", "exchange": "NSE", "sector": "Consumer Durables" }
+  ]
+}
