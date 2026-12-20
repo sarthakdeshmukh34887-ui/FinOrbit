@@ -380,7 +380,11 @@ class LLMRouter:
                     self._circuit_breakers[profile].record_failure(is_permanent=True)
                     break
                 if attempt < max_attempts:
-                    delay = min(10.0 * attempt, 30.0) if "429" in lower_err else min(2.0 * attempt, 5.0)
+                    # Longer backoff for 429, 500, and 503 errors to respect Gemini rate limits and demand
+                    if "429" in lower_err or "500" in lower_err or "503" in lower_err or "resource_exhausted" in lower_err or "unavailable" in lower_err:
+                        delay = min(20.0 * attempt, 90.0)
+                    else:
+                        delay = min(5.0 * attempt, 15.0)
                     self._sleep(delay)
 
         self._circuit_breakers[profile].record_failure(is_permanent=False)
