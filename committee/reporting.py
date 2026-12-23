@@ -141,6 +141,15 @@ def write_report_files(report: CommitteeReport, reports_dir: Path) -> tuple[Path
     md_path = reports_dir / f"{safe_id}.md"
     html_path = reports_dir / f"{safe_id}.html"
 
+    # Keep only the last 2 reports
+    all_reports = sorted(reports_dir.glob("rep-*.json"), key=lambda p: p.stat().st_mtime, reverse=True)
+    for old_report in all_reports[2:]:
+        # Remove corresponding .json, .md, .html
+        for ext in [".json", ".md", ".html"]:
+            old_file = reports_dir / (old_report.stem + ext)
+            if old_file.exists():
+                old_file.unlink()
+
     json_path.write_text(safe_json_dumps(report, indent=2), encoding="utf-8")
     md_path.write_text(render_markdown(report), encoding="utf-8")
     html_path.write_text(render_html(report), encoding="utf-8")

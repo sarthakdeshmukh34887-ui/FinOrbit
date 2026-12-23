@@ -22,7 +22,8 @@ money.
 - Deterministic financial calculations and verdict safeguards
 - Saved charts, reports, agent discussions, and historical verdicts
 - Partial-report and stale-data handling
-- Local SQLite and report storage
+- Local SQLite and report storage (automatic cleanup of artifacts older than 2 runs)
+- Enhanced market data stability (Yahoo Finance via User-Agent session)
 
 ## Agent committee
 
@@ -324,6 +325,8 @@ those prices.
 
 The default provider is Yahoo Finance through yfinance. It supplies latest
 available/EOD and historical data, not a guaranteed real-time broker feed.
+Market data fetching uses a custom browser User-Agent session to enhance
+connection stability and bypass 401 Unauthorized errors.
 
 Indicators include:
 
